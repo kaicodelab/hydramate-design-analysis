@@ -1,0 +1,103 @@
+# Home/Default
+Figma Node: 52:2836
+
+## Component Tree
+- Root (375 x 812, bg: #141A1E, position: relative, scrollable content)
+  - Status Bar (375 x 44, top: 0, left: 0)
+  - Header (left: 28, right: 28, top: 60, flex row, justify: space-between)
+    - Greeting Block (flex column)
+      - Label: "Good Morning" (12px, #90A5B4)
+      - User Name: "Harry Tran" (20px semibold, white)
+    - Icon Group (flex row, gap: 12)
+      - Notification Button (40 x 40, rounded-full, bg: #262E33)
+        - Bell Icon (24 x 24, centered)
+        - Red Dot Badge (10 x 10, top: 8, right: 8, bg: #FF3868)
+      - Settings Button (40 x 40, rounded-full, bg: #262E33)
+        - Gear Icon (24 x 24, centered)
+  - Water Progress Ring (156 x 156, top: 140, centered horizontally)
+    - Ring SVG (156 x 156, border: 8px #ADE5FC, circular)
+    - Water Wave Fill Animation (inside ring)
+    - Center Text: "1000ml" (20px semibold, white)
+  - Stats Row (left: 28, right: 28, top: 320, flex row, gap: 12)
+    - Statistic Card (flex: 1, bg: #262E33, rounded: 16px, padding: 12)
+      - Label: "Statistic" (10px, #90A5B4)
+      - Water Row: Water icon (24x24) + "800ml" (14px semibold, white)
+      - Soup Row: Soup icon (24x24) + "300ml" (14px semibold, white)
+      - Drink Row: Drink icon (24x24) + "500ml" (14px semibold, white)
+    - Target Card (flex: 1, bg: #262E33, rounded: 16px, padding: 12)
+      - Label: "Target" (10px, #90A5B4)
+      - Target Icon (24 x 24)
+      - Value: "2000ml" (14px semibold, white)
+      - Sub-label: "Daily target" (10px, #90A5B4)
+  - Add Button Container (194 x auto, top: 492, centered horizontally)
+    - Button Glow Shadow (194 x 48, offset top: 4, blur: 16px, bg: #3190E8, opacity: 0.30)
+    - Button "Add" (194 x 48, bg: #369FFF, rounded: 14px)
+      - Add/Plus Icon (20 x 20, white, margin-right: 8)
+      - Label: "Add" (14px semibold, white)
+  - Motivational Text (top: 556, centered, width: 260)
+    - "You're doing great! Keep drinking water regularly" (12px, #90A5B4)
+  - Today Chart Card (left: 28, right: 28, top: 600, bg: #262E33, rounded: 16px, padding: 16)
+    - Header Row (flex row, justify: space-between)
+      - Title: "Today chart" (16px semibold, white)
+      - View All Pill Button (h: 24, bg: #369FFF, rounded: 25px)
+        - Label: "View all" (10px, white)
+    - Line Chart Area (full width, height: 120)
+      - Chart Line Graphic (image asset)
+      - Tooltip: "7:00 / 600ml" (shown on hover/active)
+    - Time Axis Labels (flex row, justify: space-between)
+      - "5:00", "6:00", "7:00", "8:00", "9:00", "10:00" (10px, #90A5B4)
+  - History Section (left: 28, right: 28, top: 808)
+    - Header Row (flex row, justify: space-between)
+      - Title: "History" (16px semibold, white)
+      - View All Pill Button (h: 24, bg: #369FFF, rounded: 25px)
+        - Label: "View all" (10px, white)
+    - History Items (flex column, gap: 12)
+      - History Item 1 (319 x 92, bg: #262E33, rounded: 16px, padding: 12)
+        - Time Column: "9:30 AM" / "Today"
+        - Amount Column: "200ml" / progress bar (40%, blue #369FFF)
+        - Type Column: Water icon / "Water"
+      - History Item 2 (319 x 92, bg: #262E33, rounded: 16px, padding: 12)
+        - Time Column: "8:00 AM" / "Today"
+        - Amount Column: "300ml" / progress bar (60%, orange #FF7A00)
+        - Type Column: Soup icon / "Soup"
+      - History Item 3 (319 x 92, bg: #262E33, rounded: 16px, padding: 12)
+        - Time Column: "7:00 AM" / "Today"
+        - Amount Column: "150ml" / progress bar (30%, blue #369FFF)
+        - Type Column: Water icon / "Water"
+  - NavBar (290 x 64, bottom: 24, centered horizontally, bg: white, rounded: 100px)
+    - Home Tab (active, bg: #369FFF, rounded: 100px, flex row, gap: 8, px: 16)
+      - Home Icon (24 x 24)
+      - Label: "Home" (12px medium, white)
+    - Statistic Tab (inactive, px: 16)
+      - Statistic Icon (24 x 24)
+    - Reminder Tab (inactive, px: 16)
+      - Reminder Icon (24 x 24)
+  - Home Indicator (375 x 34, bottom: 0, left: 0)
+    - Color Bar (134 x 5, centered, bottom: 9, bg: #FFFFFF, rounded: 100px)
+
+## Layout Notes
+- Full-screen scrollable layout, 375x812 (iPhone frame)
+- Content extends well beyond the visible viewport (total content height exceeds 812px)
+- Header is fixed at top: 60px with left/right padding of 28px
+- The progress ring is the primary visual focal point, positioned at top: 140px
+- Stats cards use a 2-column flex layout with equal flex distribution
+- Chart and History sections stack vertically below the main water section
+- History section starts at top: 808px, meaning it requires scrolling to reach
+- NavBar is fixed at bottom: 24px, floating above the home indicator
+- NavBar uses a pill-shaped container with the active tab highlighted in #369FFF
+- Consistent 28px left/right margins for all content sections
+- Card components (Stats, Chart, History Items) all share the same surface color (#262E33) and border-radius (16px)
+
+## Interactions
+- **Notification Bell**: Tap to navigate to Notification screen (has red dot indicating unread)
+- **Settings Gear**: Tap to navigate to Profile/Settings screen
+- **Add Button**: Tap to open Add New Water/Drink modal
+- **View All (Chart)**: Tap to navigate to full Statistics view
+- **View All (History)**: Tap to navigate to full History view
+- **History Items**: Tap to view detail of individual intake entry
+- **NavBar - Home**: Currently active (highlighted)
+- **NavBar - Statistic**: Tap to navigate to Statistic screens
+- **NavBar - Reminder**: Tap to navigate to Reminder screens
+- **Progress Ring**: May be tappable to view detailed progress breakdown
+- **Target Card**: Edit icon tap to modify daily target (navigates to Set Goal)
+- **Scroll**: Vertical scroll to reach Chart and History sections below the fold

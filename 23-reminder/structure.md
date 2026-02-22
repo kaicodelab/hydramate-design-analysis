@@ -1,0 +1,90 @@
+# Reminder
+Figma Node: 58:3312
+
+## Component Tree
+- Root Frame (375 x 812, bg: #141A1E)
+  - Status Bar (375 x 44)
+    - Time "9:41", signal, wifi, battery icons (white)
+  - Page Title "Reminder" (centered, top: 64px, Poppins SemiBold 20px/32px, color: #FFFFFF)
+  - Reminder Card List (319 x auto, centered, top: ~112px, gap: 16px)
+    - Reminder Card 1 - Water (319 x auto, bg: #262E33, border-radius: 16px, padding: 20px)
+      - Top Row (flex, space-between, align-center)
+        - Time Text "09:00 AM" (Poppins SemiBold 16px, color: #FFFFFF)
+        - Sound/Vibrate Icon Button (32 x 32, color: #FFFFFF)
+      - Description Row (margin-top: 4px)
+        - Accent Dot (8 x 8, bg: #369FFF, border-radius: 50%)
+        - Text "300ml water" (Poppins Medium 14px, color: #90A5B4)
+      - Day Pills Row (flex, gap: 8px, margin-top: 12px)
+        - Day Pill "Mon" (auto x 28, bg: #369FFF, border-radius: 25px, padding: 4px 10px)
+          - Label (Poppins Medium 10px, color: #FFFFFF)
+        - Day Pill "Tue" (auto x 28, bg: #369FFF, border-radius: 25px, padding: 4px 10px)
+          - Label (Poppins Medium 10px, color: #FFFFFF)
+        - Day Pill "Wed" (auto x 28, bg: #369FFF, border-radius: 25px, padding: 4px 10px)
+          - Label (Poppins Medium 10px, color: #FFFFFF)
+        - Day Pill "Thus" (auto x 28, bg: #369FFF, border-radius: 25px, padding: 4px 10px)
+          - Label (Poppins Medium 10px, color: #FFFFFF)
+        - Day Pill "Fri" (auto x 28, bg: #369FFF, border-radius: 25px, padding: 4px 10px)
+          - Label (Poppins Medium 10px, color: #FFFFFF)
+        - Day Pill "Sat" (auto x 28, bg: #369FFF, border-radius: 25px, padding: 4px 10px)
+          - Label (Poppins Medium 10px, color: #FFFFFF)
+    - Reminder Card 2 - Soup (319 x auto, bg: #262E33, border-radius: 16px, padding: 20px)
+      - Top Row (flex, space-between, align-center)
+        - Time Text "08:00 PM" (Poppins SemiBold 16px, color: #FFFFFF)
+        - Sound/Vibrate Icon Button (32 x 32, color: #FFFFFF)
+      - Description Row (margin-top: 4px)
+        - Accent Dot (8 x 8, bg: #FF7A00, border-radius: 50%)
+        - Text "300ml Soup" (Poppins Medium 14px, color: #90A5B4)
+      - Dashed Divider (width: 100%, border-top: 1px dashed #465763, margin-top: 12px)
+      - Note Text "Dinner with Josh and family" (Poppins Medium 14px, color: #FFFFFF, margin-top: 12px)
+    - Reminder Card 3 - Drink (319 x auto, bg: #262E33, border-radius: 16px, padding: 20px)
+      - Top Row (flex, space-between, align-center)
+        - Time Text "02:00 PM" (Poppins SemiBold 16px, color: #FFFFFF)
+        - Sound/Vibrate Icon Button (32 x 32, color: #FFFFFF)
+      - Description Row (margin-top: 4px)
+        - Accent Dot (8 x 8, bg: #199E56, border-radius: 50%)
+        - Text "500ml drink" (Poppins Medium 14px, color: #90A5B4)
+      - Day Pills Row (flex, gap: 8px, margin-top: 12px)
+        - Day Pill "Mon" (auto x 28, bg: #199E56, border-radius: 25px, padding: 4px 10px)
+          - Label (Poppins Medium 10px, color: #FFFFFF)
+        - Day Pill "Wed" (auto x 28, bg: #199E56, border-radius: 25px, padding: 4px 10px)
+          - Label (Poppins Medium 10px, color: #FFFFFF)
+        - Day Pill "Fri" (auto x 28, bg: #199E56, border-radius: 25px, padding: 4px 10px)
+          - Label (Poppins Medium 10px, color: #FFFFFF)
+  - Floating Action Button (56 x 56, centered horizontally, bottom: ~160px)
+    - Circle (56 x 56, bg: #369FFF, border-radius: 50%)
+    - Plus Icon (24 x 24, color: #FFFFFF, centered)
+  - Bottom NavBar (290 x 64, centered, bottom: 50px, bg: #FFFFFF, border-radius: 100px)
+    - Tab: Home (inactive)
+      - Home 4 Icon (24 x 24, Hicon Outline, color: #141A1E)
+    - Tab: Statistic (inactive)
+      - Graph Icon (24 x 24, Hicon Linear, color: #141A1E)
+    - Tab: Reminder (active)
+      - Active Pill (bg: #369FFF, border-radius: 110px, padding: 8px 12px)
+        - Voice Circle Icon (24 x 24, color: #FFFFFF)
+        - Label "Reminder" (Poppins Medium 14px, color: #FFFFFF, gap: 12px)
+  - Home Indicator (375 x 34, bottom: 0)
+    - Indicator Bar (134 x 5, bg: #141A1E, border-radius: 100px, centered)
+
+## Layout Notes
+- Full-screen reminder list view with dark background
+- No back button or header action icons; this is a top-level tabbed page
+- Page title uses h1/20-semibold style (larger than sub-page header titles which use 16px)
+- Reminder cards stack vertically with ~16px gap
+- Content area is scrollable when reminders overflow
+- Consistent 28px horizontal padding (centered 319px content within 375px frame)
+- Each card shows a colored accent dot matching the drink type (blue for water, orange for soup, green for drink)
+- Day pills within cards use the same drink-type color as the accent dot
+- Card 2 (Soup) has a unique note section below a dashed divider, showing additional context text
+- Card 1 and Card 3 show selected day-of-week pills; Card 2 shows no day pills (replaced by note)
+- FAB is centered horizontally in the space between the card list and the NavBar
+
+## Interactions
+- Reminder Card (tap): Opens reminder detail/edit screen (Screen 24 - Reminder Add)
+- Sound/Vibrate Icon: Toggles reminder sound/vibration mode
+- Day Pills: Non-interactive display; configured through the edit screen
+- Floating Action Button (+): Opens "Add Reminder" bottom sheet (Screen 24)
+- NavBar Home tab: Navigate to Home screen (Screen 03)
+- NavBar Statistic tab: Navigate to Statistic screen (Screen 19)
+- NavBar Reminder tab: Current active tab (no action)
+- Swipe on card: Potential swipe-to-delete gesture
+- Scroll: Vertical scroll for the reminder card list area

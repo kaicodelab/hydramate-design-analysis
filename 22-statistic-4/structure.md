@@ -1,0 +1,82 @@
+# Statistic/4
+Figma Node: 56:6647
+
+## Component Tree
+- Root (375 x 812, bg: #141A1E, position: relative)
+  - Status Bar (375 x 44, top: 0, left: 0)
+  - Page Title: "Statistic" (centered horizontally, top: 64)
+  - 2-Column Grid (left: 16, right: 16, top: 117, gap: 12px horizontal)
+    - Left Column (width: 165, left: 16)
+      - Today Chart Mini Card (165 x 209, top: 117, bg: #262E33, rounded: 16px)
+        - Title: "Today chart" (Poppins SemiBold 16px/24px, white, top: 16, left: 16)
+        - Line Chart SVG (left: 16, right: 16, top: 60, height: 108)
+          - SVG path stroke (blue line chart graphic)
+      - Today Water Donut Card (165 x 281, top: 338, bg: #262E33, rounded: 16px)
+        - Title: "Today Water" (Poppins SemiBold 16px/24px, white, top: 16, left: 16)
+        - Crosshair Grid Lines
+          - Horizontal line (full width, y: 124, color: #465763)
+          - Vertical line (centered, full height, color: #465763)
+        - Donut Ring (100 x 100, left: 33, top: 74)
+          - Outer arc (SVG ellipse path, stroke: drink type colors)
+          - Inner arc (SVG ellipse path, stroke: drink type colors)
+        - Center Percentage: "80%" (Poppins SemiBold 20px/32px, white, top: 108, centered)
+        - Bottom Value: "1600ml" (Poppins SemiBold 20px/32px, white, top: 205, centered)
+        - Sub-label: "Target: 2000ml" (Poppins Medium 12px/20px, #90A5B4, top: 243, centered)
+    - Right Column (width: 166, left: 193)
+      - This Week Bar Chart Card (166 x 209, top: 117, bg: #262E33, rounded: 16px)
+        - Title: "This week" (Poppins SemiBold 16px/24px, white, top: 16, left: 16)
+        - Grouped Bar Chart Area (width: 133, bottom: 52, height: 81)
+          - 7 bar groups (one per day: Mon-Sun)
+            - Each group: 3 bars (Water #369FFF, Soup #FF7A00, Drink #199E56)
+            - Bar width: 6px, gap between bars: 1px
+      - Soup Card (166 x 85, top: 338, bg: #262E33, rounded: 12px)
+        - Progress Fill Background (w: 66, full height, bg: #8D5929, left-aligned, rounded: 12px left)
+        - Soup Icon (24 x 24, left: 16, top: 16)
+        - Label: "Soup" (Poppins Medium 12px/20px, white, left: 16, top: 50)
+        - Value: "300ml" (Poppins SemiBold 16px/24px, white, left: 90, top: 30)
+      - Water Card (166 x 86, top: 435, bg: #262E33, rounded: 12px)
+        - Progress Fill Background (w: 115, full height, bg: #004D6C, left-aligned, rounded: 12px left)
+        - Water Icon (24 x 24, left: 16, top: 16)
+        - Label: "Water" (Poppins Medium 10px/16px, white, left: 16, top: 50)
+        - Value: "800ml" (Poppins SemiBold 16px/24px, white, left: 90, top: 30)
+      - Drink Card (166 x 86, top: 533, bg: #262E33, rounded: 12px)
+        - Progress Fill Background (w: 90, full height, bg: #04592B, left-aligned, rounded: 12px left)
+        - Drink Icon (24 x 24, left: 16, top: 16)
+        - Label: "Drink" (Poppins Medium 10px/16px, white, left: 16, top: 50)
+        - Value: "500ml" (Poppins SemiBold 16px/24px, white, left: 90, top: 30)
+  - Motivational Text (centered horizontally, top: 639, width: 220)
+    - "You got 50% of today's goal, keep focus on your health!" (Poppins Medium 12px/20px, #90A5B4)
+  - NavBar (290 x 64, bottom: 50, centered horizontally, bg: white, rounded: 100px)
+    - Home Tab (inactive, icon only)
+      - Home Icon (24 x 24, color: #141A1E)
+    - Statistic Tab (active, bg: #369FFF, rounded: 110px, flex row, gap: 12px, px: 8-12)
+      - Graph Icon (24 x 24, white)
+      - Label: "Statistic" (14px medium, white)
+    - Reminder Tab (inactive, icon only)
+      - Reminder Icon (24 x 24, color: #141A1E)
+  - Home Indicator (375 x 34, bottom: 0, left: 0)
+    - Color Bar (134 x 5, centered, bg: #141A1E, rounded: 100px)
+
+## Layout Notes
+- Full-screen fixed layout at 375x812 (iPhone 14 Pro frame)
+- Uses a 2-column masonry-style grid with 12px gutter between columns
+- Left column starts at x: 16, right column starts at x: 193
+- Left column items: Today Chart (209px tall) stacked above Today Water donut (281px tall)
+- Right column items: This Week bar chart (209px tall) stacked above three drink type summary cards (85-86px each)
+- The drink type summary cards (Soup, Water, Drink) in the right column are stacked vertically with implicit gaps
+- Soup card top: 338 aligns horizontally with the Today Water donut card top: 338
+- The motivational text sits below both columns at top: 639, centered
+- NavBar is fixed at bottom: 50px, floating above the home indicator
+- Consistent card surface color (#262E33) across all cards
+- Chart mini cards use border-radius: 16px while drink type summary cards use border-radius: 12px
+- Drink type progress cards use a partial-width colored fill as a progress indicator (left-aligned within the card)
+
+## Interactions
+- **NavBar - Home**: Tap to navigate to Home screens
+- **NavBar - Statistic**: Currently active (highlighted with #369FFF pill)
+- **NavBar - Reminder**: Tap to navigate to Reminder screens
+- **Today Chart Mini Card**: Tap to expand or navigate to detailed Today Chart view (Statistic/1)
+- **This Week Bar Chart Card**: Tap to expand or navigate to detailed This Week view (Statistic/2)
+- **Today Water Donut Card**: Tap to expand or navigate to detailed donut breakdown (Statistic/3)
+- **Drink Type Cards (Soup/Water/Drink)**: Tap to view detailed intake for that type
+- **Swipe between Statistic screens**: Horizontal navigation between Statistic/1 through Statistic/4

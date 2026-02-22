@@ -1,0 +1,83 @@
+# Profile
+Figma Node: 52:3027
+
+## Component Tree
+- Root (375 x 812, bg: #141A1E, position: relative)
+  - Status Bar (375 x 44, top: 0, left: 0)
+  - Header (top: 60, left: 28, right: 28, flex row, space-between, align: center)
+    - Back Button (40 x 40, bg: #262E33, rounded: 70px, shadow)
+      - Back Arrow Icon (24 x 24)
+    - Title: "Setting Goal" (16px semibold, white)
+    - Kebab Menu Button (40 x 40, bg: #262E33, rounded: 70px, shadow)
+      - Three Dots Icon (24 x 24)
+  - Avatar (80 x 80, top: 128, centered horizontally)
+    - Circular User Photo (rounded: full)
+  - User Name (top: 220, centered)
+    - "Harry Tran" (20px semibold, white)
+  - Edit Profile Button (top: 260, centered)
+    - Pill Button (h: 24, bg: #369FFF, rounded: 25px, px: 10, py: 4, shadow)
+      - Edit Icon (12 x 12)
+      - Text: "Edit Profile" (10px medium, white)
+  - Stat Cards Row (top: 308, left: 28, right: 28, flex row, gap: 12)
+    - Water Card (flex: 1, bg: #262E33, rounded: 16px, p: 12, flex column, gap: 8, align: center)
+      - Icon Circle (40 x 40, bg: rgba(54,159,255,0.15), rounded: full)
+        - Water Icon (24 x 24)
+      - Value: "800ml" (14px semibold, white)
+      - Label: "Water" (10px medium, #90A5B4)
+    - Soup Card (flex: 1, bg: #262E33, rounded: 16px, p: 12, flex column, gap: 8, align: center)
+      - Icon Circle (40 x 40, bg: rgba(255,122,0,0.15), rounded: full)
+        - Soup Icon (24 x 24)
+      - Value: "300ml" (14px semibold, white)
+      - Label: "Soup" (10px medium, #90A5B4)
+    - Drink Card (flex: 1, bg: #262E33, rounded: 16px, p: 12, flex column, gap: 8, align: center)
+      - Icon Circle (40 x 40, bg: rgba(25,158,86,0.15), rounded: full)
+        - Drink Icon (24 x 24)
+      - Value: "500ml" (14px semibold, white)
+      - Label: "Drink" (10px medium, #90A5B4)
+  - Motivational Text (top: 432, centered, w: 260)
+    - "You're doing great! Keep drinking water regularly" (12px medium, #90A5B4, text-center)
+  - This Week Chart Card (top: 472, left: 28, right: 28, bg: #262E33, rounded: 16px, p: 16)
+    - Header Row (flex, space-between, mb: 16)
+      - Title: "This week" (16px semibold, white)
+      - View All Pill (h: 24, bg: #369FFF, rounded: 25px)
+    - Bar Chart Area (h: 120, flex row, gap: 8, align: end)
+      - Day Column (flex: 1, for each Mon-Sun)
+        - Stacked Bars (w: 16px)
+          - Drink Bar (bg: #199E56, rounded-top: 2px)
+          - Soup Bar (bg: #FF7A00)
+          - Water Bar (bg: #369FFF, rounded-bottom: 2px)
+    - Day Labels Row (flex, space-between, mt: 8)
+      - Mon, Tue, Wed, Thu, Fri, Sat, Sun (10px, #90A5B4)
+    - Legend Row (flex row, gap: 16, justify: center, mt: 12)
+      - Water Legend (dot #369FFF + "Water")
+      - Soup Legend (dot #FF7A00 + "Soup")
+      - Drink Legend (dot #199E56 + "Drink")
+  - Log Out Button (top: 720, left: 28, right: 28)
+    - Glow Shadow (bg: #3190E8, blur: 16px, opacity: 30%)
+    - Button (h: 48, bg: transparent, border: 1px #465763, rounded: 14px, flex center, gap: 8)
+      - Logout Icon (20 x 20)
+      - Text: "Log out" (14px semibold, #90A5B4)
+  - Home Indicator (375 x 34, bottom: 0)
+    - Color Bar (134 x 5, centered, bottom: 9, bg: white, rounded: 100px)
+
+## Layout Notes
+- Full-screen profile layout, 375x812 (iPhone frame)
+- All elements use absolute positioning
+- Content vertical flow: Header (60px) -> Avatar (128px) -> Name (220px) -> Edit Profile (260px) -> Stat Cards (308px) -> Motivation (432px) -> Chart (472px) -> Log Out (720px)
+- The header uses the same Rounded Icon Button style as other screens (40x40, #262E33, rounded: 70px)
+- The header title says "Setting Goal" (this appears to be the Settings/Profile section title)
+- Stat cards use colored translucent icon backgrounds (15% opacity of each type's color)
+- The bar chart uses stacked bars for each day of the week
+- The log out button is an outlined style (transparent bg, border only) unlike the filled CTA buttons
+- The glow shadow behind the log out button uses the same blue glow as primary buttons, creating a subtle effect behind the outlined button
+- No bottom NavBar on this screen (it is accessed via navigation from Home)
+
+## Interactions
+- Back button: navigates back to the previous screen (Home)
+- Kebab menu: opens additional options (e.g., delete account, privacy settings)
+- Avatar: may be tappable to change profile photo
+- Edit Profile pill button: opens profile editing interface
+- Stat cards (Water, Soup, Drink): may be tappable for detailed statistics per type
+- View All pill on chart: navigates to full statistics screen
+- Bar chart: visual only (not directly interactive)
+- Log Out button: signs the user out and navigates to login/onboarding screen

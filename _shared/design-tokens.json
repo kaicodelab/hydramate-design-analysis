@@ -1,0 +1,168 @@
+{
+  "device": {
+    "name": "iPhone 14 Pro",
+    "width": 375,
+    "height": 812
+  },
+  "colors": {
+    "neutral": {
+      "1": { "hex": "#141A1E", "role": "Background / App base / Darkest" },
+      "2": { "hex": "#262E33", "role": "Card surface / Input bg / Secondary surface" },
+      "3": { "hex": "#465763", "role": "Disabled / Border / Divider" },
+      "4": { "hex": "#90A5B4", "role": "Secondary text / Labels / Captions / Placeholders" },
+      "6": { "hex": "#FFFFFF", "role": "Primary text on dark / Headings / White elements" }
+    },
+    "primary": {
+      "2": { "hex": "#ADE5FC", "role": "Progress track / Light accent / Ring border / Loading bar track" },
+      "3": { "hex": "#369FFF", "role": "CTA buttons / Active state / Links / Water accent / Brand blue" },
+      "shadow": { "hex": "#3190E8", "role": "Button glow shadow base" }
+    },
+    "secondary": {
+      "1": { "hex": "#FF3868", "role": "Delete / Danger / Notification badge / Destructive actions" },
+      "2": { "hex": "#FF7A00", "role": "Soup type color / Orange accent / Category indicator" },
+      "4": { "hex": "#199E56", "role": "Drink type color / Green accent / Success" }
+    },
+    "background": {
+      "3": { "hex": "#141A1E", "role": "App background (alias of Neutral/1)" }
+    },
+    "drinkTypes": {
+      "water": { "hex": "#369FFF", "label": "Water", "icon": "water.svg" },
+      "soup":  { "hex": "#FF7A00", "label": "Soup",  "icon": "soup-07.svg" },
+      "drink": { "hex": "#199E56", "label": "Drink", "icon": "cup-of-drink.svg" }
+    }
+  },
+  "typography": {
+    "fontFamily": "Poppins, sans-serif",
+    "systemFont": "SF Pro Display / SF Pro Text (status bar only)",
+    "weights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    },
+    "styles": {
+      "display": {
+        "fontSize": 48,
+        "lineHeight": 56,
+        "fontWeight": 600,
+        "letterSpacing": 0,
+        "usage": "Large number inputs (Add new screen, Set Goal)"
+      },
+      "h1/24-semibold": {
+        "fontSize": 24,
+        "lineHeight": 32,
+        "fontWeight": 600,
+        "letterSpacing": 0,
+        "usage": "App name, page titles (Hydramate)"
+      },
+      "h1/20-semibold": {
+        "fontSize": 20,
+        "lineHeight": 32,
+        "fontWeight": 600,
+        "letterSpacing": 0,
+        "usage": "Key metrics (1000ml), user name, large time display"
+      },
+      "h2/16-semibold": {
+        "fontSize": 16,
+        "lineHeight": 24,
+        "fontWeight": 600,
+        "letterSpacing": -0.16,
+        "usage": "Section titles (Today chart, History), target values"
+      },
+      "body/14-semibold": {
+        "fontSize": 14,
+        "lineHeight": 20,
+        "fontWeight": 600,
+        "letterSpacing": -0.14,
+        "usage": "Button text, emphasis values (200ml in cards)"
+      },
+      "body/14-medium": {
+        "fontSize": 14,
+        "lineHeight": 20,
+        "fontWeight": 500,
+        "letterSpacing": -0.14,
+        "usage": "Body text, nav labels, descriptions"
+      },
+      "label/12-medium": {
+        "fontSize": 12,
+        "lineHeight": 20,
+        "fontWeight": 500,
+        "letterSpacing": -0.12,
+        "usage": "Labels (Target), timestamps, secondary info"
+      },
+      "caption/10-medium": {
+        "fontSize": 10,
+        "lineHeight": 16,
+        "fontWeight": 500,
+        "letterSpacing": -0.2,
+        "usage": "Captions, pill labels (View all), chart axis labels"
+      }
+    }
+  },
+  "spacing": {
+    "screenPaddingHorizontal": 28,
+    "cardPaddingInternal": 12,
+    "cardGap": 12,
+    "sectionGap": 28,
+    "iconPadding": 10
+  },
+  "borderRadius": {
+    "card": 16,
+    "button": 14,
+    "pillSmall": 25,
+    "pillLarge": 100,
+    "circle": 9999,
+    "navBar": 100,
+    "modal": 24,
+    "progressRing": 171
+  },
+  "shadows": {
+    "s1-card": {
+      "css": "0px 4px 45px 0px rgba(27, 169, 225, 0.08)",
+      "color": "rgba(27, 169, 225, 0.08)",
+      "x": 0, "y": 4, "blur": 45, "spread": 0
+    },
+    "buttonGlow": {
+      "css": "0px 14px 16px 0px rgba(49, 144, 232, 0.30)",
+      "color": "rgba(49, 144, 232, 0.30)",
+      "x": 0, "y": 14, "blur": 16, "spread": 0
+    }
+  },
+  "layout": {
+    "statusBar": { "height": 44, "position": "fixed top" },
+    "homeIndicator": { "height": 34, "barWidth": 134, "barHeight": 5, "barRadius": 100 },
+    "navBar": {
+      "width": 290,
+      "height": 64,
+      "bottomOffset": 50,
+      "radius": 100,
+      "bgColor": "#FFFFFF"
+    },
+    "contentStartY": 68,
+    "contentWidth": 319
+  },
+  "iconography": {
+    "library": "Hicon",
+    "variants": ["Bold", "Linear", "Outline"],
+    "standardSize": 24,
+    "navIcons": ["Home 4", "Graph", "Voice Circle"],
+    "actionIcons": ["Notification 3", "Setting", "Edit 2", "Close", "Arrow Down"],
+    "typeIcons": ["water", "soup (07)", "cup-of-drink"]
+  },
+  "components": {
+    "progressRing": {
+      "outerSize": 156,
+      "borderWidth": 8,
+      "borderColor": "#ADE5FC",
+      "bgColor": "#141A1E",
+      "fillAnimation": "wave SVG overlay"
+    },
+    "loadingBar": {
+      "width": 44,
+      "height": 4,
+      "trackColor": "#ADE5FC",
+      "fillColor": "varies by drink type",
+      "radius": 6
+    }
+  }
+}

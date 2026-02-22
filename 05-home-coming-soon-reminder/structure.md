@@ -1,0 +1,100 @@
+# Home / Coming Soon Reminder
+Figma Node: 52:1923
+
+## Component Tree
+- Root (375 x 812, bg: #141A1E, position: relative)
+  - Status Bar (375 x 44, top: 0, left: 0)
+  - Leaf Decoration Top-Left (104.04 x 121.75, top: -16, left: -31)
+    - Leaf illustration (clipped, decorative, bleeds off-screen)
+  - Water Drop Decorations
+    - Drop 1 (22.63 x 35.56, top: 128, left: 335)
+    - Drop 2 (8.61 x 8.59, top: 97.18, left: 35.3)
+    - Drop 3 (12.82 x 12.85, top: 133.07, left: 114.2)
+  - Header (top: 60, left: 28, right: 28, flex row, space-between)
+    - Greeting Block (flex column)
+      - Label: "Good Morning" (12px, #90A5B4)
+      - Name: "Harry Tran" (20px semibold, white)
+    - Icon Group (flex row, gap: 12)
+      - Notification Button (40 x 40, bg: #262E33, rounded: 70px)
+        - Bell Icon (24 x 24)
+        - Red Dot (10 x 10, bg: #FF3868, top-right)
+      - Settings Button (40 x 40, bg: #262E33, rounded: 70px)
+        - Gear Icon (24 x 24)
+  - Reminder Card (top: 120, left: 28, right: 28)
+    - Container (bg: #262E33, rounded: 16px, padding: 16, flex row, overflow: hidden)
+      - Content Column (flex column, gap: 8, z: 10)
+        - Label: "Coming soon" (10px, #90A5B4)
+        - Time Row (flex row, gap: 8, align: center)
+          - Clock Icon (16 x 16)
+          - Time: "09:00 AM" (14px semibold, white)
+        - Amount Row (flex row, gap: 4, align: center)
+          - Water Icon (16 x 16)
+          - Text: "300ml water" (12px, #90A5B4)
+        - Add Now Button (h: 32, px: 16, bg: #369FFF, rounded: 14px)
+          - Text: "Add now" (12px semibold, white)
+      - Glass Illustration (80 x 100, z: 10)
+      - Background Decoration (absolute inset: 0, opacity: 0.1)
+  - Circular Progress Ring (156 x 156, top: 290, centered horizontally)
+    - Ring SVG (progress border: 8px #ADE5FC)
+    - Center Text: "1000ml" (20px semibold, white)
+  - Stats Row (top: 470, left: 28, right: 28, flex row, gap: 12)
+    - Statistic Card (flex: 1, bg: #262E33, rounded: 16px, p: 12)
+      - Label: "Statistic" (10px, #90A5B4)
+      - Water Row: icon + "800ml" (14px semibold, white)
+      - Soup Row: icon + "300ml" (14px semibold, white)
+      - Drink Row: icon + "500ml" (14px semibold, white)
+    - Target Card (flex: 1, bg: #262E33, rounded: 16px, p: 12)
+      - Label: "Target" (10px, #90A5B4)
+      - Target Icon (24 x 24)
+      - Value: "2000ml" (14px semibold, white)
+      - Sub-label: "Daily target" (10px, #90A5B4)
+  - Add Button (top: 642, centered, w: 194)
+    - Glow Shadow (bg: #3190E8, blur: 16px, opacity: 30%)
+    - Button (h: 48, bg: #369FFF, rounded: 14px, flex center)
+      - Plus Icon (20 x 20)
+      - Text: "Add" (14px semibold, white)
+  - Motivational Text (top: 706, centered, w: 260)
+    - "You're doing great! Keep drinking water regularly" (12px, #90A5B4)
+  - Today Chart Card (top: 750, left: 28, right: 28, bg: #262E33, rounded: 16px, p: 16)
+    - Header Row (flex, space-between)
+      - Title: "Today chart" (16px semibold, white)
+      - View All Pill (h: 24, bg: #369FFF, rounded: 25px)
+    - Line Chart Image (h: 120, full width)
+    - Time Labels: 5:00, 6:00, 7:00, 8:00, 9:00, 10:00 (10px, #90A5B4)
+  - History Section (top: 958, left: 28, right: 28)
+    - Header Row (flex, space-between)
+      - Title: "History" (16px semibold, white)
+      - View All Pill (h: 24, bg: #369FFF, rounded: 25px)
+    - History Items (flex column, gap: 12)
+      - Item 1: 9:30 AM / Today / 200ml / Water (40% progress)
+      - Item 2: 8:00 AM / Today / 300ml / Soup (60% progress)
+      - Item 3: 7:00 AM / Today / 150ml / Water (30% progress)
+  - NavBar (bottom: 24, centered, 290 x 64, bg: white, rounded: 100px)
+    - Home Tab (active, bg: #369FFF, icon + label)
+    - Statistic Tab (inactive, icon only)
+    - Reminder Tab (inactive, icon only)
+  - Leaf Decoration Bottom-Right (184 x 261, bottom: 0, right: 0)
+  - Home Indicator (375 x 34, bottom: 0)
+    - Color Bar (134 x 5, centered, bottom: 9, bg: white, rounded: 100px)
+
+## Layout Notes
+- Full-screen scrollable home layout, 375x812 (iPhone frame)
+- All elements use absolute positioning relative to the root
+- The screen is a scrollable variant of the Home screen with a "Coming soon" reminder card injected at top: 120
+- Content vertical flow: StatusBar -> Header (60px) -> Reminder Card (120px) -> Progress Ring (290px) -> Stats (470px) -> Add Button (642px) -> Motivation (706px) -> Chart (750px) -> History (958px)
+- Leaf decorations bleed off-screen at corners (decorative, not interactive)
+- Water drop accents are small decorative elements scattered in the upper portion
+- The reminder card has an overflow:hidden background decoration image
+- The NavBar floats above the bottom with a bottom: 24px offset (not edge-to-edge)
+
+## Interactions
+- Notification bell button: navigates to Notifications screen
+- Settings gear button: navigates to Settings/Profile
+- "Add now" button in reminder card: quick-add 300ml water from the reminder
+- Add button (blue CTA): navigates to Add New screen
+- "View all" pill on Today chart: navigates to full statistics
+- "View all" pill on History: navigates to full history
+- History item cards: tappable, may navigate to detail
+- NavBar tabs: Home (current), Statistic, Reminder navigation
+- Progress ring: visual indicator only (not tappable)
+- Reminder card: may be swipeable to dismiss

@@ -1,0 +1,107 @@
+# Statistic/3
+Figma Node: 56:6602
+
+## Component Tree
+- Root Frame (375 x 812, bg: #141A1E)
+  - Status Bar (375 x 44, top: 0, left: 0)
+    - Time, signal, wifi, battery icons (white)
+  - Screen Title "Statistic" (centered horizontally, top: 64, Poppins SemiBold 20px/32px, white)
+  - Today Chart Card (319 x 232, left: 28, top: 124, bg: #262E33, border-radius: 16px)
+    - Card Title "Today chart" (Poppins SemiBold 16px/24px, white, top: 16, left: 20)
+    - Grid Lines (3 horizontal dashed lines within chart area)
+      - Grid Line 1 (dashed, y: 59 from card top, color: #465763)
+      - Grid Line 2 (dashed, y: 120 from card top, color: #465763)
+      - Grid Line 3 (dashed, y: 180 from card top, color: #465763)
+    - Line Chart Area (full card width, height: 122, top: 58 from card top)
+      - SVG Vector Path (blue line #369FFF, stroke connecting data points)
+      - Active Data Point (positioned at y: 116-120 from card top)
+        - Outer Glow Circle (32 x 32, #369FFF at ~15% opacity)
+        - Middle Circle (20 x 20, #369FFF at ~30% opacity)
+        - Inner Dot (12 x 12, solid #369FFF)
+    - Tooltip Card (97 x 64, white bg, border-radius: 16px, shadow: s1, positioned above active data point)
+      - Time Label "7:00" (Poppins Medium 12px/20px, color: #90A5B4)
+      - Value "600ml" (Poppins SemiBold 14px/20px, color: #369FFF)
+      - Loading Bar Container (44 x 4, rotation: -90deg)
+        - Track (44 x 4, bg: #ADE5FC, border-radius: 6px)
+        - Fill (19 x 4, bg: #369FFF, border-radius: 6px)
+    - X-Axis Labels (flex row, justify: space-between, top: 200 from card top, padding: 0 20px)
+      - "5:00" (Poppins Medium 10px/16px, #90A5B4)
+      - "6:00" (Poppins Medium 10px/16px, #90A5B4)
+      - "7:00" (Poppins Medium 10px/16px, #90A5B4)
+      - "8:00" (Poppins Medium 10px/16px, #90A5B4)
+      - "9:00" (Poppins Medium 10px/16px, #90A5B4)
+      - "10:00" (Poppins Medium 10px/16px, #90A5B4)
+  - This Week Bar Chart Card (319 x 232, left: 28, top: 376, bg: #262E33, border-radius: 16px)
+    - Card Title "This week" (Poppins SemiBold 16px/24px, white, top: 16, left: 20)
+    - Grid Lines (3 horizontal dashed lines within chart area)
+      - Grid Line 1 (dashed, y: 59 from card top, color: #465763)
+      - Grid Line 2 (dashed, y: 120 from card top, color: #465763)
+      - Grid Line 3 (dashed, y: 180 from card top, color: #465763)
+    - Bar Chart Area (padded 20px left/right, bottom: 52 from card bottom, height: 121)
+      - Bar Group "Mon" (flex row, gap: 2px, align-items: flex-end)
+        - Blue Bar (6 x 108, bg: #369FFF, border-radius: 23px 23px 0 0)
+        - Green Bar (6 x 73, bg: #199E56, border-radius: 23px 23px 0 0)
+      - Bar Group "Tus" (flex row, gap: 2px, align-items: flex-end)
+        - Orange Bar (6 x 60, bg: #FF7A00, border-radius: 23px 23px 0 0)
+        - Blue Bar (6 x 88, bg: #369FFF, border-radius: 23px 23px 0 0)
+        - Green Bar (6 x 43, bg: #199E56, border-radius: 23px 23px 0 0)
+      - Bar Group "Wes" (flex row, gap: 2px, align-items: flex-end)
+        - Orange Bar (6 x 41, bg: #FF7A00, border-radius: 23px 23px 0 0)
+        - Blue Bar (6 x 77, bg: #369FFF, border-radius: 23px 23px 0 0)
+        - Green Bar (6 x 26, bg: #199E56, border-radius: 23px 23px 0 0)
+      - Bar Group "Thus" (flex row, gap: 2px, align-items: flex-end)
+        - Orange Bar (6 x 14, bg: #FF7A00, border-radius: 23px 23px 0 0)
+        - Blue Bar (6 x 91, bg: #369FFF, border-radius: 23px 23px 0 0)
+        - Green Bar (6 x 70, bg: #199E56, border-radius: 23px 23px 0 0)
+      - Bar Group "Fri" (flex row, gap: 2px, align-items: flex-end)
+        - Orange Bar (6 x 22, bg: #FF7A00, border-radius: 23px 23px 0 0)
+        - Blue Bar (6 x 68, bg: #369FFF, border-radius: 23px 23px 0 0)
+        - Green Bar (6 x 37, bg: #199E56, border-radius: 23px 23px 0 0)
+      - Bar Group "Sat" (flex row, gap: 2px, align-items: flex-end)
+        - Orange Bar (6 x 40, bg: #FF7A00, border-radius: 23px 23px 0 0)
+        - Blue Bar (6 x 54, bg: #369FFF, border-radius: 23px 23px 0 0)
+        - Green Bar (6 x 91, bg: #199E56, border-radius: 23px 23px 0 0)
+      - Bar Group "Sun" (flex row, gap: 2px, align-items: flex-end)
+        - Blue Bar (6 x 99, bg: #369FFF, border-radius: 23px 23px 0 0)
+        - Green Bar (6 x 49, bg: #199E56, border-radius: 23px 23px 0 0)
+    - X-Axis Labels (flex row, justify: space-between, top: 200 from card top, padding: 0 20px)
+      - "Mon" (Poppins Medium 10px/16px, #90A5B4)
+      - "Tus" (Poppins Medium 10px/16px, #90A5B4)
+      - "Wes" (Poppins Medium 10px/16px, #90A5B4)
+      - "Thus" (Poppins Medium 10px/16px, #90A5B4)
+      - "Fri" (Poppins Medium 10px/16px, #90A5B4)
+      - "Sat" (Poppins Medium 10px/16px, #90A5B4)
+      - "Sun" (Poppins Medium 10px/16px, #90A5B4)
+  - Bottom NavBar (290 x 64, centered horizontally, bottom: 50px, bg: #FFFFFF, border-radius: 100px)
+    - Home Tab (icon 24x24, inactive, color: #141A1E)
+    - Statistic Tab (active, bg: #369FFF, rounded: 110px, flex row, gap: 12px, padding: 8px 12px)
+      - Graph Icon (24 x 24, color: #FFFFFF)
+      - Label "Statistic" (Poppins Medium 14px/20px, color: #FFFFFF)
+    - Reminder Tab (icon 24x24, inactive, color: #141A1E)
+  - Home Indicator (375 x 34, bottom: 0)
+    - Indicator Bar (134 x 5, bg: #141A1E, border-radius: 100px, centered)
+
+## Layout Notes
+- Full-screen fixed layout, 375x812 (iPhone 14 Pro frame)
+- Two chart cards stacked vertically with 20px gap between them (card 1 ends at 356, card 2 starts at 376)
+- Both chart cards share identical dimensions (319 x 232) and styling (bg #262E33, border-radius 16px)
+- Screen title "Statistic" uses h1/20-semibold token, centered at top: 64
+- Horizontal padding of 28px on both sides for all content (matches screenPaddingHorizontal token)
+- Chart grid lines are dashed and spaced evenly at y offsets 59, 120, and 180 within each card
+- Today chart card features a line chart with an interactive tooltip showing a selected data point
+- This week bar chart uses grouped colored bars per day of the week
+- Bar columns are distributed with justify-content: space-between across the chart area (left 20 to right 20 padding within card)
+- Not all days have all three drink types; Mon and Sun only show two bar colors
+- Bar chart color legend: Blue (#369FFF) = Water, Orange (#FF7A00) = Soup, Green (#199E56) = Drink
+- NavBar is fixed at bottom: 50px with Statistic tab in active state
+- Home indicator bar matches the app background color (#141A1E) on this dark screen
+
+## Interactions
+- **Tooltip on Line Chart**: Appears on tap/hover over a data point, showing time and volume consumed
+- **Data Points (Line Chart)**: Tapping different points along the line updates the tooltip position and values
+- **Bar Groups (Bar Chart)**: Tapping a bar group could highlight and show a detail tooltip for that day
+- **NavBar - Home**: Tap to navigate to Home screen
+- **NavBar - Statistic**: Currently active (highlighted in blue pill)
+- **NavBar - Reminder**: Tap to navigate to Reminder screen
+- **Swipe Left/Right**: May navigate between Statistic sub-screens (1, 2, 3, 4)
+- **Scroll**: Content fits within viewport without scrolling on this screen

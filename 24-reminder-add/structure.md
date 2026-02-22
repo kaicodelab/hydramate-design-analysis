@@ -1,0 +1,113 @@
+# Reminder/Add
+Figma Node: 58:3591
+
+## Component Tree
+- Root Frame (375 x 812, bg: #141A1E)
+  - Status Bar (375 x 44, top: 0, left: 0)
+    - Time "9:41", signal, wifi, battery icons (white, dimmed behind overlay)
+  - Page Title "Reminder" (centered, top: ~68px, Poppins SemiBold 24px, color: #FFFFFF, dimmed behind overlay)
+  - Reminder Cards List (319 x auto, centered, top: ~120px, gap: 12px, dimmed behind overlay)
+    - Reminder Card 1 - Water (319 x auto, bg: #262E33, border-radius: 16px, padding: 16px 20px)
+      - Row: Time "09:00 AM" (Poppins SemiBold 20px, white) + Sound Icon (24 x 24, right-aligned)
+      - Row: Blue Dot (6 x 6, #369FFF) + "300ml water" (Poppins Medium 14px, #90A5B4)
+      - Day Pills Row (flex row, gap: 4px, mt: 8px)
+        - Pill "Mon" (bg: #369FFF, rounded: 25px, px: 8, py: 2, Poppins Medium 10px, white)
+        - Pill "Tue" (same style)
+        - Pill "Wed" (same style)
+        - Pill "Thus" (same style)
+        - Pill "Fri" (same style)
+        - Pill "Sat" (same style)
+    - Reminder Card 2 - Soup (319 x auto, bg: #262E33, border-radius: 16px, padding: 16px 20px)
+      - Row: Time "08:00 PM" (Poppins SemiBold 20px, white) + Sound Icon (24 x 24)
+      - Row: Orange Dot (6 x 6, #FF7A00) + "300ml Soup" (Poppins Medium 14px, #90A5B4)
+      - Dashed Divider (width: full, border: 1px dashed #465763, mt: 8px)
+      - Note: "Dinner with Josh and family" (Poppins Medium 14px, white, mt: 8px)
+    - Reminder Card 3 - Drink (319 x auto, bg: #262E33, border-radius: 16px, padding: 16px 20px)
+      - Row: Time "02:00 PM" (Poppins SemiBold 20px, white) + Sound Icon (24 x 24)
+      - Row: Green Dot (6 x 6, #199E56) + "500ml drink" (Poppins Medium 14px, #90A5B4)
+      - Day Pills Row (flex row, gap: 4px, mt: 8px)
+        - Pill "Mon" (bg: #199E56, rounded: 25px)
+        - Pill "Wed" (same style)
+        - Pill "Fri" (same style)
+  - FAB Button (56 x 56, centered, below cards, bg: #262E33, border-radius: 9999px, dimmed behind overlay)
+    - Plus Icon (24 x 24, color: #369FFF)
+  - Bottom NavBar (290 x 64, centered, bottom: 50px, bg: #FFFFFF, border-radius: 100px, dimmed behind overlay)
+    - Home Tab (icon only, Home 4, 24 x 24, color: #141A1E)
+    - Statistic Tab (icon only, Graph, 24 x 24, color: #141A1E)
+    - Reminder Tab (active, bg: #369FFF pill, rounded: 110px, padding: 8px 12px)
+      - Voice Circle Icon (24 x 24, white) + Label "Reminder" (14px medium, white)
+  - Overlay Backdrop (375 x 812, bg: rgba(0,0,0,0.50), z-index: above all background content)
+  - Bottom Sheet Modal (375 x auto, bottom: 0, left: 0, bg: #262E33, border-radius: 24px 24px 0 0, z-index: above overlay)
+    - Handle Bar (40 x 4, centered, top: 12px, bg: #465763, border-radius: 9999px)
+    - Close Button (24 x 24, top: 24px, right: 28px, circular border, icon: X / Close)
+    - Sheet Header (px: 28, pt: 28px)
+      - Title: "Add Reminder" (Poppins SemiBold 24px, color: #FFFFFF)
+      - Subtitle: "Select these options below:" (Poppins Medium 14px, color: #90A5B4, mt: 4px)
+    - Type Selector Row (px: 28, mt: 20px, flex row, gap: 8px)
+      - Water Pill (active) (flex: 1, bg: transparent, border: 1.5px solid #369FFF, border-radius: 16px, py: 16px, flex column, align: center, gap: 8px)
+        - Water Icon (24 x 24, colored #369FFF)
+        - Label: "Water" (Poppins Medium 14px, color: #FFFFFF)
+      - Soup Pill (inactive) (flex: 1, bg: #1A2228, border: 1.5px solid transparent, border-radius: 16px, py: 16px, flex column, align: center, gap: 8px)
+        - Soup Icon (24 x 24, colored #FF7A00)
+        - Label: "Soup" (Poppins Medium 14px, color: #FFFFFF)
+      - Drink Pill (inactive) (flex: 1, bg: #1A2228, border: 1.5px solid transparent, border-radius: 16px, py: 16px, flex column, align: center, gap: 8px)
+        - Cup Icon (24 x 24, colored #199E56)
+        - Label: "Drink" (Poppins Medium 14px, color: #FFFFFF)
+    - Time & Volume Section (px: 28, mt: 24px, flex row)
+      - Time Picker Area (flex: 1)
+        - Labels Row (flex row, gap: ~40px)
+          - "HOUR" (Poppins Medium 12px, color: #90A5B4, letter-spacing: 1px)
+          - "MINUTE" (Poppins Medium 12px, color: #90A5B4, letter-spacing: 1px)
+        - Arrow Up Row (flex row, gap: ~40px, mt: 8px)
+          - Up Chevron Icon (16 x 16, color: #465763)
+          - Up Chevron Icon (16 x 16, color: #465763)
+        - Time Value Row (flex row, align: center, mt: 4px)
+          - Hour Value: "09" (Poppins SemiBold 48px, color: #FFFFFF)
+          - Colon: ":" (Poppins SemiBold 48px, color: #FFFFFF)
+          - Minute Value: "03" (Poppins SemiBold 48px, color: #FFFFFF)
+        - Arrow Down Row (flex row, gap: ~40px, mt: 4px)
+          - Down Chevron Icon (16 x 16, color: #465763)
+          - Down Chevron Icon (16 x 16, color: #465763)
+      - Dashed Vertical Divider (width: 1px, border: dashed #465763, height: ~120px, mx: 16px)
+      - Volume Picker Area (flex: 0.6, align: center)
+        - Label: "VOILUME" (Poppins Medium 12px, color: #90A5B4, letter-spacing: 1px)
+        - Water Glass Icon (24 x 24, color: #90A5B4, mt: 8px)
+        - Volume Value: "300" (Poppins SemiBold 48px, color: #369FFF, mt: 4px)
+        - Unit Label: "(ml)" (Poppins Medium 14px, color: #90A5B4, mt: 2px)
+    - Note Input Field (mx: 28, mt: 24px, bg: #141A1E, border-radius: 16px, padding: 16px 20px, min-height: 120px)
+      - Placeholder: "You wanna add some note here...?" (Poppins Medium 14px, color: #465763)
+    - Add Reminder Button (mx: 28, mt: 24px, mb: 20px)
+      - Button (width: 319px, height: 48px, bg: #369FFF, border-radius: 14px, centered)
+        - Label: "Add Reminder" (Poppins SemiBold 14px, color: #FFFFFF)
+      - Shadow Layer (width: 295px, height: 48px, bg: #3190E8, blur: 16px, opacity: 0.30, offset-y: 14px, border-radius: 16px)
+  - Home Indicator (375 x 34, bottom: 0)
+    - Indicator Bar (134 x 5, centered, bottom: 9px, bg: #FFFFFF, border-radius: 100px)
+
+## Layout Notes
+- This screen is the Reminder screen (23) with a bottom sheet modal overlay for adding a new reminder
+- All background content (status bar, title, reminder cards, FAB, NavBar) is visible but dimmed behind a ~50% black overlay
+- The bottom sheet slides up from the bottom and covers approximately the lower 75% of the screen
+- The bottom sheet has rounded top corners (24px radius) consistent with the shared modal component
+- A gray handle bar at the top of the sheet indicates it can be dragged to dismiss
+- Close button (X) is positioned at the top-right corner of the sheet
+- The type selector uses three equal-width pill buttons; Water is selected (active) by default with a blue border
+- Inactive type pills have a darker background (#1A2228) with no visible border
+- The time picker uses up/down chevron arrows for hour and minute scrolling
+- A dashed vertical divider separates the time picker from the volume picker
+- The volume value "300" is displayed in the active type color (#369FFF for water)
+- The note input field spans the full content width with a darker background than the sheet
+- The "Add Reminder" CTA button uses the standard primary button style with blue glow shadow
+- Content is padded 28px from both sides of the sheet, matching the app's screenPaddingHorizontal token
+
+## Interactions
+- Close Button (X): Dismiss the bottom sheet, return to Reminder screen (23)
+- Handle Bar: Drag down to dismiss the bottom sheet
+- Overlay Backdrop: Tap to dismiss the bottom sheet
+- Type Selector Pills:
+  - Water: Select water type (border changes to #369FFF, volume color becomes #369FFF)
+  - Soup: Select soup type (border changes to #FF7A00, volume color becomes #FF7A00)
+  - Drink: Select drink type (border changes to #199E56, volume color becomes #199E56)
+- Time Picker Up/Down Arrows: Increment/decrement hour or minute values
+- Volume Picker: Tap or scroll to change the volume amount in ml
+- Note Input: Tap to activate keyboard and enter an optional note/message for the reminder
+- "Add Reminder" Button: Submit the form and create a new reminder with selected type, time, volume, and note

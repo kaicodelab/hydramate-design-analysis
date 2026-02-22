@@ -1,0 +1,117 @@
+# Statistic/1
+Figma Node: 56:6536
+
+## Component Tree
+- Root Frame (375 x 812, bg: #141A1E)
+  - Status Bar (375 x 44, top: 0, left: 0) [iOS system]
+    - Time "9:41", signal, wifi, battery icons (white)
+  - Page Title "Statistic" (centered horizontally, top: 64)
+    - Text: "Statistic" (Poppins SemiBold 20px/32px, #FFFFFF)
+  - Today Chart Card (319 x 232, left: 28, top: 124, bg: #262E33, border-radius: 16px)
+    - Card Title "Today chart" (left: 20, top: 16)
+      - Text: "Today chart" (Poppins SemiBold 16px/24px, #FFFFFF)
+    - Chart Grid Area (padded 20px left/right within card)
+      - Grid Line 1 - dashed (y: ~59 from card top, full width minus padding, color: #465763)
+      - Grid Line 2 - dashed (y: ~120 from card top, full width minus padding, color: #465763)
+      - Grid Line 3 - dashed (y: ~180 from card top, full width minus padding, color: #465763)
+    - Line Chart SVG Path (left: 30, top: 58 from card top, w: ~260, h: ~122)
+      - Blue vector line (#369FFF) plotting data points from 5:00 to 10:00
+    - Data Point Dot (centered on 7:00 value, ~center of chart)
+      - Outer Glow Ellipse (32 x 32, bg: #369FFF, opacity: ~20%)
+      - Inner Glow Ellipse (20 x 20, bg: #369FFF, opacity: ~40%)
+      - Center Dot (8 x 8, bg: #369FFF, border-radius: 50%)
+    - Tooltip Card (97 x 64, positioned above/right of data point, bg: #FFFFFF, border-radius: 16px, shadow: s1)
+      - Time Label "7:00" (Poppins Medium 12px/20px, #90A5B4)
+      - Value Label "600ml" (Poppins SemiBold 14px/20px, #369FFF)
+      - Vertical Loading Bar (rotated 90deg, 44 x 4, track: #ADE5FC, fill: #369FFF 19px wide, border-radius: 6px)
+    - X-Axis Labels Row (left: 20, right: 20, top: 200 from card top, flex row, justify: space-between)
+      - "5:00" (Poppins Medium 10px/16px, #90A5B4)
+      - "6:00" (Poppins Medium 10px/16px, #90A5B4)
+      - "7:00" (Poppins Medium 10px/16px, #90A5B4)
+      - "8:00" (Poppins Medium 10px/16px, #90A5B4)
+      - "9:00" (Poppins Medium 10px/16px, #90A5B4)
+      - "10:00" (Poppins Medium 10px/16px, #90A5B4)
+  - Pagination Dots (centered horizontally, top: 380, w: ~54, h: 6)
+    - Dot 1 (4 x 4, inactive, #465763, border-radius: 50%)
+    - Dot 2 (4 x 4, inactive, #465763, border-radius: 50%)
+    - Dot 3 (6 x 6, active, #369FFF, border-radius: 50%)
+    - Dot 4 (4 x 4, inactive, #465763, border-radius: 50%)
+    - Dot 5 (4 x 4, inactive, #465763, border-radius: 50%)
+    - Dot 6 (4 x 4, inactive, #465763, border-radius: 50%)
+  - History Items Section (left: 28, right: 28, top: 410, flex column, gap: 18)
+    - History Item 1 (319 x ~92, no card bg -- flat/inline layout, 3-column flex)
+      - Column 1 (Time)
+        - Label "Time" (10px, #90A5B4)
+        - Value "9:30 AM" (14px semibold, #FFFFFF)
+        - Sub-label "Today" (10px, #90A5B4)
+      - Column 2 (You got)
+        - Label "You got" (10px, #90A5B4)
+        - Value "200ml" (14px semibold, #FFFFFF)
+        - Progress Bar (44 x 4, track: #ADE5FC, fill: #369FFF)
+      - Column 3 (Type)
+        - Label "Type" (10px, #90A5B4)
+        - Icon: Water (24 x 24)
+        - Type Name "Water" (10px, #90A5B4)
+    - Divider Line 1 (319 x 1, bg: #465763)
+    - History Item 2 (319 x ~92, 3-column flex)
+      - Column 1 (Time)
+        - Label "Time" (10px, #90A5B4)
+        - Value "9:30 AM" (14px semibold, #FFFFFF)
+        - Sub-label "March 02" (10px, #90A5B4)
+      - Column 2 (You got)
+        - Label "You got" (10px, #90A5B4)
+        - Value "100ml" (14px semibold, #FFFFFF)
+        - Progress Bar (44 x 4, track: #ADE5FC, fill: #FF7A00)
+      - Column 3 (Type)
+        - Label "Type" (10px, #90A5B4)
+        - Icon: Soup (24 x 24)
+        - Type Name "Soup" (10px, #90A5B4)
+    - Divider Line 2 (319 x 1, bg: #465763)
+    - History Item 3 (319 x ~92, 3-column flex)
+      - Column 1 (Time)
+        - Label "Time" (10px, #90A5B4)
+        - Value "9:30 AM" (14px semibold, #FFFFFF)
+        - Sub-label "March 02" (10px, #90A5B4)
+      - Column 2 (You got)
+        - Label "You got" (10px, #90A5B4)
+        - Value "400ml" (14px semibold, #FFFFFF)
+        - Progress Bar (44 x 4, track: #ADE5FC, fill: #199E56)
+      - Column 3 (Type)
+        - Label "Type" (10px, #90A5B4)
+        - Icon: Drink / Cup (24 x 24)
+        - Type Name "Drink" (10px, #90A5B4)
+  - NavBar (290 x 64, centered horizontally, bottom: 50, bg: #FFFFFF, border-radius: 100px)
+    - Home Tab (inactive, icon only)
+      - Home Icon (24 x 24, color: #141A1E)
+    - Statistic Tab (active, bg: #369FFF pill, border-radius: 110px, padding: 8px 12px)
+      - Graph Icon (24 x 24, color: #FFFFFF)
+      - Label "Statistic" (14px medium, #FFFFFF, gap: 12px from icon)
+    - Reminder Tab (inactive, icon only)
+      - Reminder Icon (24 x 24, color: #141A1E)
+  - Home Indicator (375 x 34, bottom: 0)
+    - Indicator Bar (134 x 5, centered, bg: #141A1E, border-radius: 100px)
+
+## Layout Notes
+- Full-screen single-view layout, 375 x 812 (iPhone 14 Pro frame)
+- No header bar with back button -- this is a top-level tab screen; title "Statistic" is displayed directly
+- The Today Chart Card is the primary visual element, positioned at top: 124px with 28px side margins
+- Chart card uses internal 20px padding for grid lines and axis labels
+- The line chart is rendered as an SVG vector path within the card
+- Data point at 7:00 has a multi-layer glow effect (outer ellipse + inner ellipse + solid dot)
+- Tooltip card floats above/right of the data point with white background and shadow
+- Tooltip contains a vertical loading bar (rotated 90deg) showing the value proportion
+- Pagination dots indicate 6 chart pages; 3rd dot is active (larger + blue), suggesting the user can swipe between chart types
+- History items in this screen variant appear without individual card backgrounds (flat/inline layout), unlike the Home screen variant which uses #262E33 card backgrounds
+- Items are separated by horizontal divider lines (#465763) instead of card gaps
+- Consistent 28px horizontal margins for all content sections
+- NavBar is fixed at bottom: 50px with "Statistic" tab active (blue pill with icon + label)
+- Home indicator bar matches the dark background (#141A1E) on this screen
+
+## Interactions
+- **Pagination Dots / Chart Card Swipe**: Horizontal swipe to navigate between chart types (Today chart, This week, Today Water, etc.) -- 6 pages total
+- **Data Point on Chart**: Tap/hover to show tooltip with time and value details
+- **History Items**: Tap to view detail of individual intake entry
+- **NavBar - Home**: Tap to navigate to Home screen
+- **NavBar - Statistic**: Currently active (blue pill highlight)
+- **NavBar - Reminder**: Tap to navigate to Reminder screen
+- **Scroll**: Vertical scroll if content extends beyond visible viewport
